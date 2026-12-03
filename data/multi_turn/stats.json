@@ -1,0 +1,86 @@
+{
+  "generated_at_utc": "2026-12-03T05:16:30.655300+00:00",
+  "config": {
+    "mode": "multi_turn",
+    "model": "gemini-3.5-flash-lite",
+    "num_tasks": 40,
+    "k": 2,
+    "max_turns": 3,
+    "start_seed": 0,
+    "end_seed": 39,
+    "temperature": 0.7,
+    "sleep_sec": 3.5,
+    "verifier_version": "v3"
+  },
+  "counts": {
+    "num_tasks": 40,
+    "total_episodes": 80,
+    "api_errors": 0,
+    "total_pass": 57,
+    "total_fail": 23,
+    "pass_rate": 0.7125,
+    "accepted_after_dedupe": 56,
+    "duplicate_pass_removed": 1,
+    "rejected_saved": 23
+  },
+  "agent_behavior": {
+    "avg_turns_per_episode": 2.42,
+    "episodes_using_run_sql": 80,
+    "run_sql_usage_rate": 1.0,
+    "episodes_self_corrected_to_pass": 57
+  },
+  "task_signal_breakdown": {
+    "tasks_with_ge_1_pass_sft": 33,
+    "tasks_with_both_pass_and_fail_dpo_rl": 9,
+    "tasks_all_pass": 24,
+    "tasks_all_fail": 7,
+    "pass_at_k_rate": 0.825
+  },
+  "reason_code_breakdown": {
+    "pass": 57,
+    "primary_result_mismatch": 22,
+    "syntax_or_runtime_error": 1
+  },
+  "per_template_pass_rate": {
+    "city_category_margin_leader": {
+      "total": 10,
+      "pass": 7,
+      "pass_rate": 0.7
+    },
+    "first_vs_subsequent_spend": {
+      "total": 10,
+      "pass": 6,
+      "pass_rate": 0.6
+    },
+    "mom_revenue_growth": {
+      "total": 10,
+      "pass": 9,
+      "pass_rate": 0.9
+    },
+    "retained_customers_yoy_growth": {
+      "total": 10,
+      "pass": 0,
+      "pass_rate": 0.0
+    },
+    "returned_products_above_cat_avg": {
+      "total": 10,
+      "pass": 6,
+      "pass_rate": 0.6
+    },
+    "rolling_3m_net_profit": {
+      "total": 10,
+      "pass": 9,
+      "pass_rate": 0.9
+    },
+    "tier_damaged_refund_share": {
+      "total": 10,
+      "pass": 10,
+      "pass_rate": 1.0
+    },
+    "top2_products_category_share": {
+      "total": 10,
+      "pass": 10,
+      "pass_rate": 1.0
+    }
+  }
+}

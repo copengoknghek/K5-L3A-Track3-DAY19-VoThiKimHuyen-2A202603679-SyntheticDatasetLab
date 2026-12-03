@@ -1,0 +1,43 @@
+{
+  "single_turn_accepted_count": 71,
+  "multi_turn_accepted_count": 56,
+  "sft_messages_exported": 127,
+  "dpo_pairs_exported": 38,
+  "dpo_unique_tasks": 15,
+  "single_turn_tasks_with_ge_2_unique_solutions": 21,
+  "sql_char_length": {
+    "min": 654,
+    "max": 2405,
+    "avg": 1394.8
+  },
+  "sql_pattern_rates": {
+    "uses_case": {
+      "count": 33,
+      "rate": 0.4648
+    },
+    "uses_coalesce": {
+      "count": 70,
+      "rate": 0.9859
+    },
+    "uses_cte": {
+      "count": 57,
+      "rate": 0.8028
+    },
+    "uses_strftime": {
+      "count": 20,
+      "rate": 0.2817
+    },
+    "uses_subquery": {
+      "count": 57,
+      "rate": 0.8028
+    },
+    "uses_substr": {
+      "count": 10,
+      "rate": 0.1408
+    },
+    "uses_window": {
+      "count": 56,
+      "rate": 0.7887
+    }
+  }
+}

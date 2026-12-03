@@ -1,0 +1,77 @@
+{
+  "generated_at_utc": "2026-12-03T04:29:26.395647+00:00",
+  "config": {
+    "model": "gemini-3.5-flash-lite",
+    "num_tasks": 10,
+    "k": 3,
+    "start_seed": 0,
+    "end_seed": 9,
+    "temperature": 0.7,
+    "sleep_sec": 2.0,
+    "verifier_version": "v2"
+  },
+  "counts": {
+    "num_tasks": 10,
+    "total_rollouts": 30,
+    "api_errors": 0,
+    "total_pass": 13,
+    "total_fail": 17,
+    "pass_rate": 0.4333,
+    "accepted_after_dedupe": 13,
+    "duplicate_pass_removed": 0,
+    "rejected_saved": 17
+  },
+  "task_signal_breakdown": {
+    "tasks_with_ge_1_pass_sft": 6,
+    "tasks_with_both_pass_and_fail_dpo_rl": 3,
+    "tasks_all_pass": 3,
+    "tasks_all_fail": 4,
+    "pass_at_k_rate": 0.6
+  },
+  "reason_code_breakdown": {
+    "primary_result_mismatch": 17,
+    "pass": 13
+  },
+  "per_template_pass_rate": {
+    "city_category_margin_leader": {
+      "total": 3,
+      "pass": 1,
+      "pass_rate": 0.3333
+    },
+    "first_vs_subsequent_spend": {
+      "total": 3,
+      "pass": 0,
+      "pass_rate": 0.0
+    },
+    "mom_revenue_growth": {
+      "total": 6,
+      "pass": 4,
+      "pass_rate": 0.6667
+    },
+    "retained_customers_yoy_growth": {
+      "total": 3,
+      "pass": 0,
+      "pass_rate": 0.0
+    },
+    "returned_products_above_cat_avg": {
+      "total": 3,
+      "pass": 0,
+      "pass_rate": 0.0
+    },
+    "rolling_3m_net_profit": {
+      "total": 3,
+      "pass": 3,
+      "pass_rate": 1.0
+    },
+    "tier_damaged_refund_share": {
+      "total": 3,
+      "pass": 3,
+      "pass_rate": 1.0
+    },
+    "top2_products_category_share": {
+      "total": 6,
+      "pass": 2,
+      "pass_rate": 0.3333
+    }
+  }
+}
